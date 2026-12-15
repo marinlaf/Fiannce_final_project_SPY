@@ -1,0 +1,38 @@
+# Local inputs and generated artifacts may contain licensed market data.
+/Data/
+/Outputs/
+
+# Python environments, caches and notebook checkpoints
+.venv/
+.venv-*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local credentials
+.env
+.env.*
+.envrc
+.aws/
+.ssh/
+.netrc
+.pypirc
+credentials.json
+secrets.json
+*.pem
+*.key
+*.p12
+
+# Editor and temporary files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.tmp
+*.bak
+~$*
